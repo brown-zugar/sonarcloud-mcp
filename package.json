@@ -1,0 +1,25 @@
+{
+  "name": "sonarcloud-mcp",
+  "version": "1.0.0",
+  "description": "Sonar Cloud MCP",
+  "keywords": [
+    "sonarcloud",
+    "mcp"
+  ],
+  "license": "ISC",
+  "author": "Hitss",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.0.0-beta.2",
+    "tsx": "^4.23.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.0",
+    "typescript": "^6.0.3"
+  }
+}

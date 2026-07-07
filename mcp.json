@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "sonarcloud-hitss": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["tsx", "sonarcloud-mcp/src/index.ts"]
+    }
+  }
+}
